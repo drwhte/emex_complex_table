@@ -1,0 +1,59 @@
+/**
+ * Design-system tokens for UI kit.
+ * Derived from Figma:
+ * - UI Kit. Design System (`svUXBGM46UuEoS9Vup1jvc`)
+ * - Interface-System. Design System (`4DbqMbAJto8AAL8skUKXHK`)
+ */
+
+:root {
+  /* Core colors (Figma: Fon, White, Black, Line) */
+  --ui-bg: #f1efec; /* Fon */
+  --ui-panel: #ffffff;
+  --ui-text: #000000;
+  --ui-text-muted: #808080;
+  --ui-border: #e0e0e0; /* Line */
+
+  /* Primary action (Figma: Main) */
+  --ui-primary: #f9b122;
+  --ui-primary-hover: #f3a100;
+  --ui-primary-active: #e09100;
+
+  /* Secondary / ghost */
+  --ui-secondary-bg: #ffffff;
+  --ui-secondary-hover: #f7f7f7;
+  --ui-ghost-hover: #f7f7f7;
+
+  /* Danger / destructive */
+  --ui-danger: #e64c4c;
+  --ui-danger-hover: #ef6666;
+
+  /* Success */
+  --ui-success: #34c759;
+
+  /* Form */
+  --ui-input-bg: #ffffff;
+  --ui-input-border: #e0e0e0;
+  --ui-input-focus: var(--ui-primary);
+  --ui-error: #e64c4c;
+
+  /* Spacing */
+  --ui-space-1: 4px;
+  --ui-space-2: 8px;
+  --ui-space-3: 12px;
+  --ui-space-4: 16px;
+  --ui-space-5: 20px;
+  --ui-space-6: 24px;
+
+  /* Radius */
+  --ui-radius-sm: 4px;
+  --ui-radius-md: 8px;
+  --ui-radius-lg: 16px;
+
+  /* Typography */
+  /* Figma uses Graphik LC / Graphik Compact LC; provide good fallbacks */
+  --ui-font: 'Graphik LC', Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI,
+    Roboto, Arial, sans-serif;
+  --ui-font-heading: 'Graphik Compact LC', 'Graphik LC', Inter, ui-sans-serif, system-ui,
+    -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --ui-font-mono: ui-monospace, monospace;
+}

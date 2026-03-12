@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  /* Keep app shell aligned with UI kit tokens */
+  --bg: var(--ui-bg, #f1efec);
+  --panel: var(--ui-panel, #ffffff);
+  --text: var(--ui-text, #000000);
+  --muted: var(--ui-text-muted, #808080);
+  --border: var(--ui-border, #e0e0e0);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ui-font, ui-sans-serif), system-ui, -apple-system, Segoe UI, Roboto,
+    Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 40px 24px 20px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.content {
+  padding: 0 24px 40px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.card {
+  padding: 16px 18px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--ui-radius-lg, 16px);
+}
+
+.cardTitle {
+  font-weight: 600;
+}
+
+.cardBody {
+  margin-top: 8px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
